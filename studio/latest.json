@@ -1,0 +1,16 @@
+{
+  "product": "CloudPierStudio",
+  "channel": "stable",
+  "version": "1.0.0",
+  "published": "2027-01-02",
+  "file": "CloudPier-Studio-Setup-1.0.0.exe",
+  "bytes": 77009375,
+  "sha256": "50615171bb1c6df821f0b4688a949aee2f29cf56fe9e0155e85fe3ac9c5d0e0e",
+  "notes": [
+    "首次发布 CloudPier Studio，支持三维地球与地表白模双主题、城市卡组和独立提醒中心。",
+    "支持本地加密资源库、SSH、端口检测、Linux 状态读取与加密备份。",
+    "内置 CloudPier Pocket 手机网页控制台，绑定 AWS、Google Cloud 或 Oracle Cloud 实例后可确认开关机。",
+    "Studio 使用独立安装目录和更新通道，可与云栈 4.x 并存。"
+  ],
+  "signature": "UrIsj1R10H+7yKJD69T32+Icr0PqNAJem8CJdUrkSefLiV/1GSdu4+9hIklSte6DTl/dT+CsczWyVgMkjEN9t15hTP6ohoiUJIXPvqlFp3Da+Rmrpgc+UtGf2cQ+6/8O5Ohjvy/bfsJEW9t8bcT+qFK9DtBaxJtEcoS67TiNzXZvMarJ6U20v6fEzHE7wU5FF+wYqBB/hETL5JGTQY77W+1yL4Tg7OBrIA2C0gSQaLXDrS66wm6vIjVB3B392KAae/NS2QB0O6Ho0my2oevFVFXbmJ8ot7YMkyq/f6tDrnEmZTQlYDD/XNRrfvCTGf+VRAHKE3FQYYNFsg3+Ei1O7rpQq/H+2Zbybem97VuuzEkZKE9NuA+Al7nF7mPFUtBEpqAWKLztpKgEUC59A58L/QxBnMr1+TqlozHlB+wk01WjsV4d6Z796T1/hJGqqTreItIUElOzSq9RmKhC6+t/+t8238F9xg2bxZCbRws/QLuOAlCCpFmZaj5cEzGXXDUv"
+}
